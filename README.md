@@ -43,6 +43,11 @@ forward its port on your router. VNC listens on localhost only: reach it through
 radio attached*. The QRP Labs QDX, its CAT and audio, real RF reception and transmission are
 **not tested yet**. The interface and the detailed guides are in Italian.
 
+**Roadmap (not implemented):** a local *field mode*, where the operator uses the touch screen and a
+physical keyboard to answer stations, call CQ and choose the band, with JS8Call as the radio and
+decoding engine and a STOP control always within reach. Today's software is read-only and cannot
+transmit. The LAN page will stay read-only.
+
 ---
 
 ## Caratteristiche
@@ -126,6 +131,29 @@ Non ci sono ancora release.
 
 Negli ascolti: **A ME** = diretto al tuo nominativo, **HB** = heartbeat, **GEN** = attività
 generale, **ST** = storico, **…** = messaggio ancora incompleto.
+
+## Roadmap
+
+La dashboard di oggi **non può trasmettere né comandare la radio**. L'obiettivo a lungo termine è una
+vera stazione da campo, usabile seduti in un prato o su una cima.
+
+| Fase | Contenuto | Stato |
+|---|---|---|
+| 1. Modalità remota | Stazione fissa (es. in garage): JS8Call sul Raspberry, controllo dal PC di casa via VNC in SSH, dashboard LCD/LAN in sola lettura | **Disponibile.** Provata senza radio; con QDX e RF ancora da provare |
+| 2. Modalità campo locale | Dashboard touch interattiva e tastiera fisica USB/Bluetooth, con JS8Call come motore radio e di decodifica | **Non implementata** |
+| 3. Pagina LAN | Resta in sola lettura, finché non esisterà un progetto separato e sicuro per autenticazione e controllo remoto | **Regola già in vigore** |
+| 4. Sensori da campo | GPS per ora e locatore, stato della batteria, informazioni su antenna e SWR quando disponibili | **Non implementata** |
+
+Nella modalità campo l'operatore dovrà poter:
+
+- toccare una stazione o un messaggio ricevuto e rispondere;
+- scrivere con una tastiera fisica;
+- chiamare CQ e inviare heartbeat, risposta SNR, INFO e macro;
+- scegliere banda e frequenza;
+- vedere la coda dei messaggi e lo stato TX/RX, con **STOP sempre raggiungibile**;
+- attivare esplicitamente il trasmettitore, con conferme contro i tocchi accidentali.
+
+Vincoli e punti aperti sono in [ARCHITETTURA.md](docs/ARCHITETTURA.md#roadmap-modalità-campo-non-implementata).
 
 ## Test
 
