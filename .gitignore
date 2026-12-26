@@ -1,0 +1,42 @@
+__pycache__/
+*.pyc
+.venv/
+
+# Configurazione personale: MAI nel repository (l'unica versionata e' config.example.toml)
+config.toml
+config.local.toml
+*.local.toml
+.env
+.env.*
+JS8Call.ini
+JS8Call*.ini
+
+# Password e chiavi
+vncpasswd
+*.passwd
+*.pem
+*.key
+id_*
+
+# Log, registrazioni e catture reali (gli esempi inventati stanno in tests/dati)
+*.log
+ALL.TXT
+DIRECTED.TXT
+*.adi
+*.wav
+*.pcap
+*.pcapng
+*cattur*
+*capture*
+
+# File temporanei e copie
+*.tmp
+*.bak
+*.swp
+*~
+*.prima-di-*
+*.prima-del-*
+.DS_Store
+Thumbs.db
+*.tar.gz
+*.zip

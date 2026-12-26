@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>JS8 Field Dashboard</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/stile.css">
+</head>
+<body>
+<main id="schermo" data-stato="IN ATTESA" data-origine="ASSENTE">
+  <header>
+    <h1 id="nominativo"></h1>
+    <div class="ora"><time id="orologio">--:--:--</time><span id="ntp"><span id="utc">--:--:--</span> UTC · <span id="sincronia">…</span></span></div>
+  </header>
+  <section class="stato">
+    <strong id="stato">…</strong>
+    <div class="radio">
+      <div><span id="banda">—</span><span id="frequenza">—</span></div>
+      <div><span class="modo">MODO <b id="modo">—</b></span><span id="frequenza-nota"></span></div>
+    </div>
+  </section>
+  <p id="motivo"></p>
+  <ol id="ascolti"></ol>
+  <footer>
+    <span class="spia" id="qdx"><b>QDX USB</b> <i></i></span>
+    <span class="spia" id="ethernet"><b>ETHERNET</b> <i></i></span>
+    <span class="spia" id="programma"><b>JS8CALL</b> <i></i></span>
+  </footer>
+  <p id="dati"></p>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

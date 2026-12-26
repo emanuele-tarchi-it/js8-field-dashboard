@@ -1,0 +1,46 @@
+# JS8 Field Dashboard: configurazione di esempio (versionata, solo valori generici).
+#
+# NON modificare questo file: copialo e modifica la copia.
+#   sul Raspberry:  /etc/stazione/config.toml   (creata da install.sh, mai sovrascritta)
+#   sul tuo PC:     config.local.toml           (ignorata da git)
+# Nella copia puoi tenere solo le righe che cambi: per il resto valgono questi valori.
+# Qui non servono password: non scriverne.
+
+[stazione]
+# N0CALL e' un segnaposto: metti il tuo nominativo nella copia locale.
+nominativo = "N0CALL"
+# Facoltativi, NON usati e NON mostrati dalla dashboard in questa milestone.
+# Un valore che inizia con "ESEMPIO" vale come "non compilato".
+locatore = "ESEMPIO-DA-COMPILARE"
+antenna = "ESEMPIO-DA-COMPILARE"
+
+[web]
+# 0.0.0.0 = visibile dalla rete di casa. "127.0.0.1" = solo dal Raspberry stesso.
+indirizzo = "0.0.0.0"
+porta = 8080
+# Chi non arriva da queste reti (solo reti private) riceve un rifiuto.
+reti_consentite = ["127.0.0.0/8", "10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16"]
+
+[js8call]
+abilitato = true
+# Dove la dashboard ASCOLTA. In JS8Call: Settings > Reporting > API > UDP Server.
+indirizzo = "127.0.0.1"
+porta = 2242
+# JS8Call invia un segnale di vita ogni 15 s: oltre questo tempo e' "non risponde".
+scadenza_contatto_s = 40
+# PTT attivo piu' a lungo di cosi' = ERRORE (una trasmissione JS8 dura al massimo circa 30 s).
+ptt_massimo_s = 90
+
+[ascolti]
+# Oltre questa eta' un ascolto e' marcato "storico" anche se JS8Call e' attivo.
+scadenza_minuti = 15
+
+[sistema]
+interfaccia_ethernet = "eth0"
+# Testo cercato nel nome del dispositivo USB (la porta seriale non viene mai aperta).
+nome_usb_qdx = "QDX"
+
+[simulazione]
+# false = i dati del simulatore vengono ignorati. true solo per provare lo schermo.
+# "python3 -m stazione --demo" li accetta comunque, solo per quella esecuzione.
+accetta = false

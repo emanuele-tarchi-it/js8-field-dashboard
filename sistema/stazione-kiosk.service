@@ -1,0 +1,9 @@
+# Servizio UTENTE: lo avvia stazione-kiosk.desktop all'apertura del desktop.
+[Unit]
+Description=Dashboard stazione a tutto schermo
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/opt/stazione/sistema/kiosk.sh
+Restart=always
+RestartSec=5

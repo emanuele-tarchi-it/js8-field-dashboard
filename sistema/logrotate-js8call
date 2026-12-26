@@ -1,0 +1,10 @@
+# JS8Call aggiunge righe a questi file senza alcun limite.
+# Qui: al massimo circa 5 MB a file, piu' 3 copie compresse.
+@CASA@/.local/share/JS8Call/ALL.TXT @CASA@/.local/share/JS8Call/DIRECTED.TXT {
+    su @UTENTE@ @GRUPPO@
+    size 5M
+    rotate 3
+    compress
+    missingok
+    notifempty
+}

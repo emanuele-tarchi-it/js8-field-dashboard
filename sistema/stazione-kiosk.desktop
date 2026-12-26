@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Dashboard stazione
+Comment=Mostra la dashboard a tutto schermo
+Exec=/opt/stazione/sistema/kiosk-avvio.sh
+Terminal=false

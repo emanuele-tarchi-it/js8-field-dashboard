@@ -1,0 +1,12 @@
+# Servizio UTENTE: desktop virtuale 1280x800 per JS8Call, separato dall'LCD.
+[Unit]
+Description=Desktop virtuale della radio (VNC solo da localhost)
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/opt/stazione/sistema/radio-desktop.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

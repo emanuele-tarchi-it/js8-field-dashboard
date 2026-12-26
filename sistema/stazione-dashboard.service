@@ -1,0 +1,34 @@
+[Unit]
+Description=Dashboard stazione radio (sola lettura)
+Documentation=file:///opt/stazione/docs/INSTALLAZIONE.md
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 -m stazione
+WorkingDirectory=/opt/stazione
+Environment=PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
+Restart=always
+RestartSec=5
+# Log separato, con dimensione massima propria (vedi journald@stazione.conf).
+LogNamespace=stazione
+
+# Privilegi minimi. PrivateDevices nasconde /dev: il servizio NON PUO' aprire la
+# seriale del QDX ne' l'audio, qualunque cosa contenga il codice.
+DynamicUser=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_UNIX
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryMax=128M
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

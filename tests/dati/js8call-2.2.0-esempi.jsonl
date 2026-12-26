@@ -1,0 +1,6 @@
+{"params":{"NAME":"JS8Call","UTC":1800000000000,"VERSION":"2.2.1-devel","_ID":"1"},"type":"PING","value":""}
+{"params":{"DIAL":0,"FREQ":1500,"OFFSET":1500,"SELECTED":"","SPEED":1,"_ID":"2"},"type":"STATION.STATUS","value":""}
+{"params":{"DIAL":0,"FREQ":1500,"OFFSET":1500,"SELECTED":"","SPEED":1,"_ID":"3"},"type":"STATION.STATUS","value":""}
+{"params":{"DIAL":14078000,"FREQ":14079500,"OFFSET":1500,"SELECTED":"","SPEED":1,"_ID":"4"},"type":"STATION.STATUS","value":""}
+{"params":{"BAND":"20m","DIAL":14078000,"FREQ":14079500,"OFFSET":1500,"_ID":-1},"type":"RIG.FREQ","value":""}
+{"params":{"NAME":"JS8Call","UTC":1800000015000,"VERSION":"2.2.1-devel","_ID":"5"},"type":"PING","value":""}
